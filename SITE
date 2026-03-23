@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StateFlow Studio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    p {
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 30px;
+      background: #22c55e;
+      color: black;
+      font-weight: bold;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #16a34a;
+    }
+    .box {
+      background: #1e293b;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+    .price {
+      font-size: 2em;
+      color: #22c55e;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Controle estados invisíveis… e veja eles ganharem vida</h1>
+
+  <p>Transforme ideias, emoções e dados em ambientes visuais que reagem em tempo real.</p>
+
+  <div class="box">
+    <p>✔ Crie simulações visuais dinâmicas</p>
+    <p>✔ Gere conteúdo único</p>
+    <p>✔ Use em vídeos, aulas ou projetos</p>
+  </div>
+
+  <div class="price">R$ 19,90</div>
+
+  <p>Acesso imediato + futuras atualizações</p>
+
+  <a class="btn" href="https://wa.me/55SEUNUMERO">QUERO ACESSAR AGORA</a>
+
+  <div class="box">
+    <p>Garantia de 7 dias ou seu dinheiro de volta.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
